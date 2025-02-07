@@ -6,6 +6,7 @@
 \header {
 	title = "Santo"
 	composer = "Daniela Montserrat Díaz Valdés"
+	copyright = "Copyright © 2025 Daniela Montserrat Díaz Valdés"
 	tagline = "Coro Juvenil San Juan Bosco"
 }
 #(set-global-staff-size 20)
