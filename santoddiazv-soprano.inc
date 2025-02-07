@@ -66,21 +66,21 @@
 	\new Lyrics \lyricsto "voz-soprano" {
 		San -- to, san -- to,
 		san -- "to es" el Se -- ñor, __
-		Dios del U -- ni -- ver -- so.
+		Dios del u -- ni -- ver -- so.
 		Lle -- nos es -- tán __
-		el Cie -- "lo y" la tie -- rra de tu glo -- ria. __
+		el cie -- "lo y" la tie -- rra de tu glo -- ria. __
 
 		Ho -- san -- na, ho -- san -- na,
-		ho -- san -- na en el Cie -- lo.
+		ho -- san -- na en el cie -- lo.
 		Ho -- san -- na, ho -- san -- na,
-		ho -- san -- na en el Cie -- lo. __
+		ho -- san -- na en el cie -- lo. __
 
 		Ben -- di -- "to el" que vie -- ne
 		en nom -- bre del Se -- ñor. __
 
 		Ho -- san -- na, ho -- san -- na,
-		ho -- san -- na en el Cie -- lo.
+		ho -- san -- na en el cie -- lo.
 		Ho -- san -- na, ho -- san -- na,
-		ho -- san -- na en el Cie -- lo. __
+		ho -- san -- na en el cie -- lo. __
 	}
 >>
