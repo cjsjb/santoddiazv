@@ -31,8 +31,8 @@ globalTempo = {
 		\include "santoddiazv-acordes.inc"
 		\new StaffGroup <<
 			\include "santoddiazv-soprano.inc"
-			%\include "santoddiazv-mezzo.inc"
-			%\include "santoddiazv-tenor.inc"
+			\include "santoddiazv-mezzo.inc"
+			\include "santoddiazv-tenor.inc"
 		>>
 	>>
 
